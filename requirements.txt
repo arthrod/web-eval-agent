@@ -44,7 +44,7 @@ mcp==1.6.0
 monotonic==1.6
 ollama==0.4.7
 openai==1.70.0
-orjson==3.10.16
+orjson==3.11.6
 packaging==24.2
 playwright==1.51.0
 posthog==3.23.0
